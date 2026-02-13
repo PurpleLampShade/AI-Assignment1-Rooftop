@@ -1,0 +1,8 @@
+For this assignment, I used ChatGPT minimally to help me lay out and implement the building-to-roof pathfinding problem I created. Specifically, I asked for guidance on:
+
+Representing the building as a graph; as I had never used this form of graph within a class despite my familiarity with the matplotlib library.
+
+General debugging when human errors were accountable.
+
+
+AI helped me clarify the problem structure, but I made all the final decisions about how to model the building, how to assign times to stairs vs elevators, and design the visualization for the notebook. Using AI in this way allowed me to focus on understanding the algorithm and demonstrating it effectively in my video demo.
